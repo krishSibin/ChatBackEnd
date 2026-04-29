@@ -1,0 +1,723 @@
+[
+  {
+    "doc_id": "sha256:1935b1e0db07232f264e6db382c79c0100ee1c206ff55306f0c224357ee40007",
+    "source": {
+      "filename": "contract_sample.pdf",
+      "filepath": "D:\\new PRO\\ingest\\contract_sample.pdf",
+      "file_type": "pdf",
+      "size_bytes": 6539
+    },
+    "ingested_at": "2026-04-27T20:06:13.698756+00:00",
+    "pages": [
+      {
+        "page_num": 1,
+        "text": "SOFTWARE DEVELOPMENT & SERVICES AGREEMENT\nContract Reference: SDSA-2024-KL-0047\nCLIENT\nSERVICE PROVIDER\nKerala Infrastructure Investment Board (KIIB)\nRepresented by: Dr. Anitha Krishnan (Director\nGeneral)\nAddress: 5th Floor, Mascot Square,\nThiruvananthapuram, Kerala — 695033\nPAN: AAACK7890M\nIncorporated: 12 June 2009\nTechNova Solutions Pvt. Ltd.\nRepresented by: Mr. Arjun Pillai (Managing Director)\nAddress: 12th Floor, Prestige Tower, MG Road,\nBengaluru, Karnataka — 560001\nPAN: AABCT1332L\nCIN: U72900KA2018PTC112345\n1. AGREEMENT OVERVIEW\nThis Software Development and Services Agreement (\"Agreement\") is entered into as of 1st April 2024\nbetween Kerala Infrastructure Investment Board (\"Client\") and TechNova Solutions Pvt. Ltd. (\"Service\nProvider\"). This Agreement governs the development, delivery, and maintenance of a custom\nInfrastructure Project Tracking Platform for the Client's statewide infrastructure monitoring needs.\n2. SCOPE OF WORK\nThe Service Provider agrees to deliver the following:\n2.1\nDesign and development of a web-based Infrastructure Project Tracking Platform (IPTP v2.0)\n2.2\nIntegration with existing KIIB ERP system (SAP S/4HANA) via REST API\n2.3\nMobile application (Android & iOS) for field engineers\n2.4\nGIS-based project location mapping module using ArcGIS\n2.5\nTraining for 200 KIIB staff members across 14 districts of Kerala\n2.6\n24-month post-delivery Annual Maintenance Contract (AMC)\n3. CONTRACT VALUE & PAYMENT SCHEDULE\nThe total contract value is INR 2,85,00,000 (Rupees Two Crore Eighty-Five Lakhs Only) exclusive of\napplicable taxes. GST at 18% shall be charged additionally. Payment shall be made as follows:\nMilestone\nDescription\nDue Date\nAmount (INR)\nM1 — Advance\nContract signing & project kickoff\n01 April 2024\n57,00,000\nM2 — Design\nUI/UX approval & architecture sign-off\n30 June 2024\n42,75,000\nM3 — Alpha\nAlpha release & UAT commencement\n30 September 2024\n71,25,000\nM4 — Beta\nBeta release with all core modules\n31 December 2024\n71,25,000\nM5 — Go-Live\nProduction deployment & training completion 31 March 2025\n42,75,000\n4. TERM & TERMINATION\nThis Agreement shall commence on 1st April 2024 and shall remain in force until 31st March 2027,\nincluding the 24-month AMC period, unless terminated earlier. Either party may terminate this Agreement\nwith 90 days written notice. In the event of termination by the Client without cause, a penalty of INR\n28,50,000 (10% of contract value) shall be payable to the Service Provider.\n5. KEY PERSONNEL\n",
+        "tables": [
+          {
+            "table_index": 0,
+            "page": 1,
+            "bbox": [
+              72.63780212402344,
+              116.19287109375,
+              522.6378173828125,
+              224.19287109375
+            ],
+            "data": [
+              {
+                "col_0_CLIENT": "Kerala Infrastructure Investment Board (KIIB)\nRepresented by: Dr. Anitha Krishnan (Director\nGeneral)\nAddress: 5th Floor, Mascot Square,\nThiruvananthapuram, Kerala — 695033\nPAN: AAACK7890M\nIncorporated: 12 June 2009",
+                "col_1_SERVICE PROVIDER": "TechNova Solutions Pvt. Ltd.\nRepresented by: Mr. Arjun Pillai (Managing Director)\nAddress: 12th Floor, Prestige Tower, MG Road,\nBengaluru, Karnataka — 560001\nPAN: AABCT1332L\nCIN: U72900KA2018PTC112345"
+              }
+            ]
+          },
+          {
+            "table_index": 1,
+            "page": 1,
+            "bbox": [
+              77.63780212402344,
+              549.19287109375,
+              517.6378173828125,
+              657.19287109375
+            ],
+            "data": [
+              {
+                "col_0_Milestone": "M1 — Advance",
+                "col_1_Description": "Contract signing & project kickoff",
+                "col_2_Due Date": "01 April 2024",
+                "col_3_Amount (INR)": "57,00,000"
+              },
+              {
+                "col_0_Milestone": "M2 — Design",
+                "col_1_Description": "UI/UX approval & architecture sign-off",
+                "col_2_Due Date": "30 June 2024",
+                "col_3_Amount (INR)": "42,75,000"
+              },
+              {
+                "col_0_Milestone": "M3 — Alpha",
+                "col_1_Description": "Alpha release & UAT commencement",
+                "col_2_Due Date": "30 September 2024",
+                "col_3_Amount (INR)": "71,25,000"
+              },
+              {
+                "col_0_Milestone": "M4 — Beta",
+                "col_1_Description": "Beta release with all core modules",
+                "col_2_Due Date": "31 December 2024",
+                "col_3_Amount (INR)": "71,25,000"
+              },
+              {
+                "col_0_Milestone": "M5 — Go-Live",
+                "col_1_Description": "Production deployment & training completi",
+                "col_2_Due Date": "on 31 March 2025",
+                "col_3_Amount (INR)": "42,75,000"
+              }
+            ]
+          }
+        ],
+        "images": [],
+        "needs_ocr": false
+      },
+      {
+        "page_num": 2,
+        "text": "Role\nName\nQualification\nOrganisation\nProject Manager\nMs. Deepa Nair\nPMP, MBA (IIM-B)\nTechNova Solutions\nLead Architect\nMr. Sanjay Ravi\nM.Tech (IIT-M), AWS Certified\nTechNova Solutions\nClient Coordinator\nMr. Thomas George\nB.Tech, MCA\nKIIB\nQA Lead\nMs. Fathima Beevi\nISTQB Certified, B.E.\nTechNova Solutions\nGIS Specialist\nDr. Ramesh Chandran\nPh.D. (Geography), ESRI CertifiedKIIB / Consultant\n6. CONFIDENTIALITY & INTELLECTUAL PROPERTY\nAll deliverables, source code, documentation, and data produced under this Agreement shall be the\nexclusive property of Kerala Infrastructure Investment Board upon full payment. The Service Provider\nshall retain no rights to the custom-developed components. Both parties agree to maintain strict\nconfidentiality of all project-related information for a period of 5 years from the date of Agreement\ntermination.\n7. GOVERNING LAW & DISPUTE RESOLUTION\nThis Agreement shall be governed by the laws of India. Any disputes arising shall first be resolved\nthrough mediation within 30 days. If unresolved, disputes shall be referred to arbitration under the\nArbitration and Conciliation Act, 1996, with the seat of arbitration at Thiruvananthapuram, Kerala. The\narbitration panel shall consist of a sole arbitrator mutually agreed upon by both parties.\nFor Kerala Infrastructure Investment Board\nFor TechNova Solutions Pvt. Ltd.\nDr. Anitha Krishnan\nDirector General\nDate: 01 April 2024\nPlace: Thiruvananthapuram\nMr. Arjun Pillai\nManaging Director\nDate: 01 April 2024\nPlace: Bengaluru\n",
+        "tables": [
+          {
+            "table_index": 0,
+            "page": 2,
+            "bbox": [
+              70.13780212402344,
+              62.69287109375,
+              525.1378173828125,
+              170.69287109375
+            ],
+            "data": [
+              {
+                "col_0_Role": "Project Manager",
+                "col_1_Name": "Ms. Deepa Nair",
+                "col_2_Qualification": "PMP, MBA (IIM-B)",
+                "col_3_Organisation": "TechNova Solutions"
+              },
+              {
+                "col_0_Role": "Lead Architect",
+                "col_1_Name": "Mr. Sanjay Ravi",
+                "col_2_Qualification": "M.Tech (IIT-M), AWS Certified",
+                "col_3_Organisation": "TechNova Solutions"
+              },
+              {
+                "col_0_Role": "Client Coordinator",
+                "col_1_Name": "Mr. Thomas George",
+                "col_2_Qualification": "B.Tech, MCA",
+                "col_3_Organisation": "KIIB"
+              },
+              {
+                "col_0_Role": "QA Lead",
+                "col_1_Name": "Ms. Fathima Beevi",
+                "col_2_Qualification": "ISTQB Certified, B.E.",
+                "col_3_Organisation": "TechNova Solutions"
+              },
+              {
+                "col_0_Role": "GIS Specialist",
+                "col_1_Name": "Dr. Ramesh Chandran",
+                "col_2_Qualification": "Ph.D. (Geography), ESRI Certifie",
+                "col_3_Organisation": "dKIIB / Consultant"
+              }
+            ]
+          }
+        ],
+        "images": [],
+        "needs_ocr": false
+      }
+    ],
+    "extraction_meta": {
+      "method": "PyMuPDF",
+      "ocr_applied": false,
+      "total_pages": 2
+    },
+    "chunks": [
+      {
+        "chunk_id": "sha256:1935b1e0db07232f264e6db382c79c0100ee1c206ff55306f0c224357ee40007-table-0",
+        "text": "| col_0_CLIENT | col_1_SERVICE PROVIDER |\n| --- | --- |\n| Kerala Infrastructure Investment Board (KIIB)\nRepresented by: Dr. Anitha Krishnan (Director\nGeneral)\nAddress: 5th Floor, Mascot Square,\nThiruvananthapuram, Kerala — 695033\nPAN: AAACK7890M\nIncorporated: 12 June 2009 | TechNova Solutions Pvt. Ltd.\nRepresented by: Mr. Arjun Pillai (Managing Director)\nAddress: 12th Floor, Prestige Tower, MG Road,\nBengaluru, Karnataka — 560001\nPAN: AABCT1332L\nCIN: U72900KA2018PTC112345 |",
+        "page_range": [
+          1,
+          1
+        ],
+        "chunk_type": "table",
+        "token_count": 67,
+        "has_table": true,
+        "entities": [
+          {
+            "type": "CLIENT_ORGANIZATION_NAME",
+            "value": "Kerala Infrastructure Investment Board (KIIB)"
+          },
+          {
+            "type": "CLIENT_REPRESENTATIVE_NAME",
+            "value": "Dr. Anitha Krishnan"
+          },
+          {
+            "type": "CLIENT_REPRESENTATIVE_ROLE",
+            "value": "Director General"
+          },
+          {
+            "type": "CLIENT_ADDRESS",
+            "value": "5th Floor, Mascot Square, Thiruvananthapuram, Kerala — 695033"
+          },
+          {
+            "type": "CLIENT_PAN",
+            "value": "AAACK7890M"
+          },
+          {
+            "type": "CLIENT_INCORPORATION_DATE",
+            "value": "12 June 2009"
+          },
+          {
+            "type": "SERVICE_PROVIDER_ORGANIZATION_NAME",
+            "value": "TechNova Solutions Pvt. Ltd."
+          },
+          {
+            "type": "SERVICE_PROVIDER_REPRESENTATIVE_NAME",
+            "value": "Mr. Arjun Pillai"
+          },
+          {
+            "type": "SERVICE_PROVIDER_REPRESENTATIVE_ROLE",
+            "value": "Managing Director"
+          },
+          {
+            "type": "SERVICE_PROVIDER_ADDRESS",
+            "value": "12th Floor, Prestige Tower, MG Road, Bengaluru, Karnataka — 560001"
+          },
+          {
+            "type": "SERVICE_PROVIDER_PAN",
+            "value": "AABCT1332L"
+          },
+          {
+            "type": "SERVICE_PROVIDER_CIN",
+            "value": "U72900KA2018PTC112345"
+          }
+        ],
+        "local_entities": [
+          {
+            "type": "ORGANIZATION",
+            "value": "Kerala Infrastructure Investment Board",
+            "score": 0.8265,
+            "start": 58,
+            "end": 96
+          },
+          {
+            "type": "PERSON",
+            "value": "Dr. Anitha Krishnan",
+            "score": 0.9679,
+            "start": 120,
+            "end": 139
+          },
+          {
+            "type": "DATE",
+            "value": "12 June 2009",
+            "score": 0.8981,
+            "start": 260,
+            "end": 272
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "TechNova Solutions Pvt. Ltd.",
+            "score": 0.6834,
+            "start": 275,
+            "end": 303
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Arjun Pillai",
+            "score": 0.9683,
+            "start": 320,
+            "end": 336
+          }
+        ]
+      },
+      {
+        "chunk_id": "sha256:1935b1e0db07232f264e6db382c79c0100ee1c206ff55306f0c224357ee40007-table-1",
+        "text": "| col_0_Milestone | col_1_Description | col_2_Due Date | col_3_Amount (INR) |\n| --- | --- | --- | --- |\n| M1 — Advance | Contract signing & project kickoff | 01 April 2024 | 57,00,000 |\n| M2 — Design | UI/UX approval & architecture sign-off | 30 June 2024 | 42,75,000 |\n| M3 — Alpha | Alpha release & UAT commencement | 30 September 2024 | 71,25,000 |\n| M4 — Beta | Beta release with all core modules | 31 December 2024 | 71,25,000 |\n| M5 — Go-Live | Production deployment & training completi | on 31 March 2025 | 42,75,000 |",
+        "page_range": [
+          1,
+          1
+        ],
+        "chunk_type": "table",
+        "token_count": 107,
+        "has_table": true,
+        "entities": [
+          {
+            "type": "ERROR",
+            "value": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          }
+        ],
+        "local_entities": [
+          {
+            "type": "ORGANIZATION",
+            "value": "M1",
+            "score": 0.5158,
+            "start": 106,
+            "end": 108
+          },
+          {
+            "type": "DATE",
+            "value": "01 April 2024",
+            "score": 0.5674,
+            "start": 158,
+            "end": 171
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "M2 — Design",
+            "score": 0.5961,
+            "start": 188,
+            "end": 199
+          },
+          {
+            "type": "DATE",
+            "value": "30 June 2024",
+            "score": 0.5707,
+            "start": 243,
+            "end": 255
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "M3",
+            "score": 0.5737,
+            "start": 272,
+            "end": 274
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "M4",
+            "score": 0.5414,
+            "start": 354,
+            "end": 356
+          },
+          {
+            "type": "DATE",
+            "value": "31 December 2024",
+            "score": 0.6293,
+            "start": 403,
+            "end": 419
+          },
+          {
+            "type": "DATE",
+            "value": "31 March 2025",
+            "score": 0.5448,
+            "start": 498,
+            "end": 511
+          },
+          {
+            "type": "AMOUNT",
+            "value": "42,75,000",
+            "score": 0.6293,
+            "start": 514,
+            "end": 523
+          }
+        ]
+      },
+      {
+        "chunk_id": "sha256:1935b1e0db07232f264e6db382c79c0100ee1c206ff55306f0c224357ee40007-table-2",
+        "text": "| col_0_Role | col_1_Name | col_2_Qualification | col_3_Organisation |\n| --- | --- | --- | --- |\n| Project Manager | Ms. Deepa Nair | PMP, MBA (IIM-B) | TechNova Solutions |\n| Lead Architect | Mr. Sanjay Ravi | M.Tech (IIT-M), AWS Certified | TechNova Solutions |\n| Client Coordinator | Mr. Thomas George | B.Tech, MCA | KIIB |\n| QA Lead | Ms. Fathima Beevi | ISTQB Certified, B.E. | TechNova Solutions |\n| GIS Specialist | Dr. Ramesh Chandran | Ph.D. (Geography), ESRI Certifie | dKIIB / Consultant |",
+        "page_range": [
+          2,
+          2
+        ],
+        "chunk_type": "table",
+        "token_count": 94,
+        "has_table": true,
+        "entities": [
+          {
+            "type": "Role",
+            "value": "Project Manager"
+          },
+          {
+            "type": "Person Name",
+            "value": "Ms. Deepa Nair"
+          },
+          {
+            "type": "Qualification",
+            "value": "PMP, MBA (IIM-B)"
+          },
+          {
+            "type": "Organization",
+            "value": "TechNova Solutions"
+          },
+          {
+            "type": "Role",
+            "value": "Lead Architect"
+          },
+          {
+            "type": "Person Name",
+            "value": "Mr. Sanjay Ravi"
+          },
+          {
+            "type": "Qualification",
+            "value": "M.Tech (IIT-M), AWS Certified"
+          },
+          {
+            "type": "Organization",
+            "value": "TechNova Solutions"
+          },
+          {
+            "type": "Role",
+            "value": "Client Coordinator"
+          },
+          {
+            "type": "Person Name",
+            "value": "Mr. Thomas George"
+          },
+          {
+            "type": "Qualification",
+            "value": "B.Tech, MCA"
+          },
+          {
+            "type": "Organization",
+            "value": "KIIB"
+          },
+          {
+            "type": "Role",
+            "value": "QA Lead"
+          },
+          {
+            "type": "Person Name",
+            "value": "Ms. Fathima Beevi"
+          },
+          {
+            "type": "Qualification",
+            "value": "ISTQB Certified, B.E."
+          },
+          {
+            "type": "Organization",
+            "value": "TechNova Solutions"
+          },
+          {
+            "type": "Role",
+            "value": "GIS Specialist"
+          },
+          {
+            "type": "Person Name",
+            "value": "Dr. Ramesh Chandran"
+          },
+          {
+            "type": "Qualification",
+            "value": "Ph.D. (Geography), ESRI Certified"
+          },
+          {
+            "type": "Organization",
+            "value": "KIIB / Consultant"
+          }
+        ],
+        "local_entities": [
+          {
+            "type": "PERSON",
+            "value": "Ms. Deepa Nair",
+            "score": 0.9517,
+            "start": 117,
+            "end": 131
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "IIM-B",
+            "score": 0.607,
+            "start": 144,
+            "end": 149
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "TechNova Solutions",
+            "score": 0.9632,
+            "start": 153,
+            "end": 171
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Sanjay Ravi",
+            "score": 0.9665,
+            "start": 193,
+            "end": 208
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "IIT-M",
+            "score": 0.5594,
+            "start": 219,
+            "end": 224
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "TechNova Solutions",
+            "score": 0.9513,
+            "start": 243,
+            "end": 261
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Thomas George",
+            "score": 0.9744,
+            "start": 287,
+            "end": 304
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "KIIB",
+            "score": 0.6923,
+            "start": 321,
+            "end": 325
+          },
+          {
+            "type": "PERSON",
+            "value": "Ms. Fathima Beevi",
+            "score": 0.9574,
+            "start": 340,
+            "end": 357
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "TechNova Solutions",
+            "score": 0.9586,
+            "start": 384,
+            "end": 402
+          },
+          {
+            "type": "PERSON",
+            "value": "Dr. Ramesh Chandran",
+            "score": 0.9644,
+            "start": 424,
+            "end": 443
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "ESRI",
+            "score": 0.602,
+            "start": 465,
+            "end": 469
+          }
+        ]
+      },
+      {
+        "chunk_id": "sha256:1935b1e0db07232f264e6db382c79c0100ee1c206ff55306f0c224357ee40007-chunk-3",
+        "text": "SOFTWARE DEVELOPMENT & SERVICES AGREEMENT Contract Reference: SDSA-2024-KL-0047 CLIENT SERVICE PROVIDER Kerala Infrastructure Investment Board (KIIB) Represented by: Dr. Anitha Krishnan (Director General) Address: 5th Floor, Mascot Square, Thiruvananthapuram, Kerala   695033 PAN: AAACK7890M Incorporated: 12 June 2009 TechNova Solutions Pvt. Ltd. Represented by: Mr. Arjun Pillai (Managing Director) Address: 12th Floor, Prestige Tower, MG Road, Bengaluru, Karnataka   560001 PAN: AABCT1332L CIN: U72900KA2018PTC112345 1. AGREEMENT OVERVIEW This Software Development and Services Agreement (\"Agreement\") is entered into as of 1st April 2024 between Kerala Infrastructure Investment Board (\"Client\") and TechNova Solutions Pvt. Ltd. (\"Service Provider\"). This Agreement governs the development, delivery, and maintenance of a custom Infrastructure Project Tracking Platform for the Client's statewide infrastructure monitoring needs. 2. SCOPE OF WORK The Service Provider agrees to deliver the following: 2.1 Design and development of a web-based Infrastructure Project Tracking Platform (IPTP v2.0) 2.2 Integration with existing KIIB ERP system (SAP S/4HANA) via REST API 2.3 Mobile application (Android & iOS) for field engineers 2.4 GIS-based project location mapping module using ArcGIS 2.5 Training for 200 KIIB staff members across 14 districts of Kerala 2.6 24-month post-delivery Annual Maintenance Contract (AMC) 3. CONTRACT VALUE & PAYMENT SCHEDULE The total contract value is INR 2,85,00,000 (Rupees Two Crore Eighty-Five Lakhs Only) exclusive of applicable taxes. GST at 18% shall be charged additionally. Payment shall be made as follows: Milestone Description Due Date Amount (INR) M1   Advance Contract signing & project kickoff 01 April 2024 57,00,000 M2   Design UI/UX approval & architecture sign-off 30 June 2024 42,75,000 M3   Alpha Alpha release & UAT commencement 30 September 2024 71,25,000 M4   Beta Beta release with all core modules 31 December 2024 71,25,000 M5   Go-Live Production deployment & training completion 31 March 2025 42,75,000 4. TERM & TERMINATION This Agreement shall commence on 1st April 2024 and shall remain in force until 31st March 2027, including the 24-month AMC period, unless terminated earlier. Either party may terminate this Agreement with 90 days written notice. In the event of termination by the Client without cause, a penalty of INR 28,50,000 (10% of contract value) shall be payable to the Service Provider. 5. KEY PERSONNEL",
+        "page_range": [
+          1,
+          1
+        ],
+        "chunk_type": "text",
+        "token_count": 355,
+        "has_table": false,
+        "entities": [
+          {
+            "type": "ERROR",
+            "value": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          }
+        ],
+        "local_entities": [
+          {
+            "type": "ORGANIZATION",
+            "value": "Kerala Infrastructure Investment Board",
+            "score": 0.9447,
+            "start": 104,
+            "end": 142
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "KIIB",
+            "score": 0.5975,
+            "start": 144,
+            "end": 148
+          },
+          {
+            "type": "PERSON",
+            "value": "Dr. Anitha Krishnan",
+            "score": 0.963,
+            "start": 166,
+            "end": 185
+          },
+          {
+            "type": "DATE",
+            "value": "12 June 2009",
+            "score": 0.5539,
+            "start": 306,
+            "end": 318
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "TechNova Solutions Pvt. Ltd.",
+            "score": 0.7868,
+            "start": 319,
+            "end": 347
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Arjun Pillai",
+            "score": 0.9625,
+            "start": 364,
+            "end": 380
+          },
+          {
+            "type": "DATE",
+            "value": "1st April 2024",
+            "score": 0.8178,
+            "start": 627,
+            "end": 641
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "Kerala Infrastructure Investment Board",
+            "score": 0.9567,
+            "start": 650,
+            "end": 688
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "TechNova Solutions Pvt. Ltd.",
+            "score": 0.7849,
+            "start": 704,
+            "end": 732
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "KIIB",
+            "score": 0.6579,
+            "start": 1130,
+            "end": 1134
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "KIIB",
+            "score": 0.7271,
+            "start": 1312,
+            "end": 1316
+          },
+          {
+            "type": "AMOUNT",
+            "value": "INR 2,85,00,000",
+            "score": 0.5816,
+            "start": 1487,
+            "end": 1502
+          }
+        ]
+      },
+      {
+        "chunk_id": "sha256:1935b1e0db07232f264e6db382c79c0100ee1c206ff55306f0c224357ee40007-chunk-4",
+        "text": "March 2027, including the 24-month AMC period, unless terminated earlier. Either party may terminate this Agreement with 90 days written notice. In the event of termination by the Client without cause, a penalty of INR 28,50,000 (10% of contract value) shall be payable to the Service Provider. 5. KEY PERSONNEL Role Name Qualification Organisation Project Manager Ms. Deepa Nair PMP, MBA (IIM-B) TechNova Solutions Lead Architect Mr. Sanjay Ravi M.Tech (IIT-M), AWS Certified TechNova Solutions Client Coordinator Mr. Thomas George B.Tech, MCA KIIB QA Lead Ms. Fathima Beevi ISTQB Certified, B.E. TechNova Solutions GIS Specialist Dr. Ramesh Chandran Ph.D. (Geography), ESRI CertifiedKIIB / Consultant 6. CONFIDENTIALITY & INTELLECTUAL PROPERTY All deliverables, source code, documentation, and data produced under this Agreement shall be the exclusive property of Kerala Infrastructure Investment Board upon full payment. The Service Provider shall retain no rights to the custom-developed components. Both parties agree to maintain strict confidentiality of all project-related information for a period of 5 years from the date of Agreement termination. 7. GOVERNING LAW & DISPUTE RESOLUTION This Agreement shall be governed by the laws of India. Any disputes arising shall first be resolved through mediation within 30 days. If unresolved, disputes shall be referred to arbitration under the Arbitration and Conciliation Act, 1996, with the seat of arbitration at Thiruvananthapuram, Kerala. The arbitration panel shall consist of a sole arbitrator mutually agreed upon by both parties. For Kerala Infrastructure Investment Board For TechNova Solutions Pvt. Ltd. Dr. Anitha Krishnan Director General Date: 01 April 2024 Place: Thiruvananthapuram Mr. Arjun Pillai Managing Director Date: 01 April 2024 Place: Bengaluru",
+        "page_range": [
+          2,
+          2
+        ],
+        "chunk_type": "text",
+        "token_count": 265,
+        "has_table": false,
+        "entities": [
+          {
+            "type": "ERROR",
+            "value": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+          }
+        ],
+        "local_entities": [
+          {
+            "type": "DATE",
+            "value": "March 2027",
+            "score": 0.5479,
+            "start": 0,
+            "end": 10
+          },
+          {
+            "type": "AMOUNT",
+            "value": "INR 28,50,000",
+            "score": 0.6344,
+            "start": 215,
+            "end": 228
+          },
+          {
+            "type": "PERSON",
+            "value": "Ms. Deepa Nair",
+            "score": 0.8334,
+            "start": 365,
+            "end": 379
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Sanjay Ravi M.Tech",
+            "score": 0.5204,
+            "start": 431,
+            "end": 453
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Thomas George B.Tech",
+            "score": 0.5644,
+            "start": 515,
+            "end": 539
+          },
+          {
+            "type": "PERSON",
+            "value": "Ms. Fathima Beevi",
+            "score": 0.8432,
+            "start": 558,
+            "end": 575
+          },
+          {
+            "type": "PERSON",
+            "value": "Dr. Ramesh Chandran",
+            "score": 0.9159,
+            "start": 632,
+            "end": 651
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "Kerala Infrastructure Investment Board",
+            "score": 0.9362,
+            "start": 866,
+            "end": 904
+          },
+          {
+            "type": "LAW",
+            "value": "GOVERNING LAW",
+            "score": 0.5166,
+            "start": 1160,
+            "end": 1173
+          },
+          {
+            "type": "LAW",
+            "value": "laws of India",
+            "score": 0.5487,
+            "start": 1235,
+            "end": 1248
+          },
+          {
+            "type": "LAW",
+            "value": "Arbitration and Conciliation Act, 1996",
+            "score": 0.9167,
+            "start": 1396,
+            "end": 1434
+          },
+          {
+            "type": "ORGANIZATION",
+            "value": "Kerala Infrastructure Investment Board",
+            "score": 0.9388,
+            "start": 1595,
+            "end": 1633
+          },
+          {
+            "type": "PERSON",
+            "value": "Dr. Anitha Krishnan",
+            "score": 0.8792,
+            "start": 1667,
+            "end": 1686
+          },
+          {
+            "type": "PERSON",
+            "value": "Mr. Arjun Pillai",
+            "score": 0.8643,
+            "start": 1750,
+            "end": 1766
+          },
+          {
+            "type": "DATE",
+            "value": "01 April 2024",
+            "score": 0.5224,
+            "start": 1791,
+            "end": 1804
+          }
+        ]
+      }
+    ]
+  }
+]
